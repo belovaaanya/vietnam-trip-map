@@ -40,8 +40,9 @@ h1{font:600 52px/0.95 var(--disp);letter-spacing:-.01em;margin:0;text-transform:
 .rbtn[aria-pressed=true] .n,.rbtn[aria-pressed=true] .k{color:var(--blue)}
 .grp{font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:.08em;padding:10px 10px 2px 54px}
 .days{display:flex;gap:var(--s1);flex-wrap:wrap;margin:0 0 var(--s2)}
-.dbtn{all:unset;cursor:pointer;font:500 12px/1 var(--mono);padding:0 18px;height:44px;display:inline-flex;align-items:center;box-sizing:border-box;border:1px solid var(--ink);border-radius:999px;text-transform:uppercase}
-.dbtn[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.dbtn{all:unset;cursor:pointer;font:500 15px/1 var(--disp);text-transform:uppercase;letter-spacing:.01em;padding:0 16px;height:44px;display:inline-flex;align-items:center;box-sizing:border-box;border:1px solid var(--line);border-radius:2px;color:var(--ink2)}
+@media(hover:hover){.dbtn:hover{border-color:var(--ink3)}}
+.dbtn[aria-pressed=true]{border-color:var(--ink);background:var(--paper2);color:var(--ink)}
 .dbtn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2);border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
 .stats div{padding:var(--s2) 0;font-size:11px;color:var(--ink2);text-transform:uppercase}
